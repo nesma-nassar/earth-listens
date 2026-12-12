@@ -320,6 +320,7 @@ export function HomeExperience() {
           phase={promptPhase}
           line={entry.line}
           heard={heard}
+          onSkip={() => send({ type: 'skip' })}
           micDenied={entry.line === 'err.mic_denied'}
           onLanguage={(lang) => send({ type: 'language', lang })}
         />
