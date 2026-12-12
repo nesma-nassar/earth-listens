@@ -13,6 +13,7 @@ export function ListeningPrompt({
   heard,
   micDenied,
   onLanguage,
+  onSkip,
 }: {
   lang: Lang;
   phase: Extract<EntryPhase, 'prompt' | 'listen1' | 'reprompt' | 'listen2'>;
@@ -20,6 +21,7 @@ export function ListeningPrompt({
   heard: string | null;
   micDenied: boolean;
   onLanguage: (lang: Lang) => void;
+  onSkip: () => void;
 }) {
   const t = useTranslations();
   const speaking = phase === 'prompt' || phase === 'reprompt';
@@ -51,7 +53,7 @@ export function ListeningPrompt({
 
       <div
         className="absolute inset-x-0 z-20 grid justify-items-center gap-7 px-4"
-        style={{ top: '52vh' }}
+        style={{ top: 'clamp(11rem, 42svh, 28rem)' }}
       >
         <VoiceOrb state={orb} micDenied={micDenied} />
         <div role="group" className="flex flex-wrap justify-center gap-3">
@@ -89,6 +91,13 @@ export function ListeningPrompt({
           ) : null}
           {micDenied ? <p className="text-ink-muted">{t('prompt.micOff')}</p> : null}
         </div>
+        <button
+          type="button"
+          className="text-ink mt-2 inline-flex min-h-11 items-center rounded-full border border-white/25 px-4 font-medium"
+          onClick={onSkip}
+        >
+          {t('prompt.skipToMenu')}
+        </button>
       </div>
     </section>
   );
