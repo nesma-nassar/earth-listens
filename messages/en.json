@@ -143,6 +143,7 @@
     "c6body": "Start the jukebox, switch to audio-first, walk the tutorial, or guess whether a clip rose or fell."
   },
   "listen": {
+    "sampleTag": "sample",
     "title": "Explore the Earth",
     "what": "What",
     "where": "Where",
