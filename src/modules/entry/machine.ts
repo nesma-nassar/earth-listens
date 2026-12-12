@@ -140,7 +140,14 @@ export function reduceEntry(state: EntryState, event: EntryEvent): EntryState {
       if (state.phase !== 'listen1' && state.phase !== 'listen2') return state;
       return { ...state, line: 'err.mic_denied' };
     case 'skip':
-      return { ...state, phase: 'hub', introSeen: true, line: 'menu.main' };
+      return {
+        ...state,
+        phase: 'hub',
+        mode: state.mode ?? 'visual',
+        modeSource: state.modeSource ?? 'click',
+        introSeen: true,
+        line: 'menu.main',
+      };
     case 'intro_done':
       if (state.phase !== 'intro') return state;
       return { ...state, phase: 'hub', introSeen: true, line: 'menu.main' };
