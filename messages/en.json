@@ -28,6 +28,8 @@
     "current": "current page"
   },
   "banner": {
+    "frameSample": "MAP FRAMES ARE STAND-INS: the series is real",
+    "demoBadge": "DEMO",
     "sample": "SAMPLE DATA: not real measurements",
     "demo": "Demo mode: works offline",
     "nasa": "Uses NASA data. Not endorsed by NASA."
@@ -366,6 +368,7 @@
     "playEarcon": "Play sound"
   },
   "data": {
+    "keyNone": "Not required",
     "title": "Data and sources",
     "lead": "Every sound comes from a real, open dataset, except the views marked Sample. Here is where each one comes from and how fresh it is.",
     "steps": "From satellite to sound",
@@ -441,6 +444,7 @@
     "real": "Real data"
   },
   "prompt": {
+    "skipToMenu": "Skip to the menu",
     "listening": "Listening…",
     "heard": "Heard: “{text}”",
     "keyHint": "Space",
