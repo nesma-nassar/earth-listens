@@ -29,19 +29,6 @@ import {
   AlertDialogTrigger,
 } from '@/components/ui/alert-dialog';
 
-const STEPS = [
-  'Set FIRMS_MAP_KEY and run python -m earth_pipeline.fetch --layer <id>. Files land in pipeline/raw/ with raw/manifest.json.',
-  'Clean and aggregate with python -m earth_pipeline.build --layer <id> (parse, clean, aggregate).',
-  'Review the printed range, then edit public/data/layers/<id>.config.json variables.*.range and register. Schema: LayerConfigSchema.',
-  'Export public/data/layers/<id>.json with sample false, retrieved, and sha256. Schema: LayerDataSchema.',
-  'Point public/data/registry.json at that file instead of the .sample.json. Schema: RegistrySchema.',
-  'Run pnpm data:validate && pnpm test. Update the score snapshot on purpose with vitest -u and explain why.',
-  'Put WebP frames in public/frames/<id>/<t>.webp and update frames[].',
-  'Run python -m earth_pipeline.validate and commit the plots to docs/validation/.',
-  'Regenerate quiz truth with pnpm data:quiz and explanations with pnpm data:explanations.',
-  'Add narration MP3s and set status to recorded in public/audio/narration/manifest.json.',
-];
-
 const RULES = [
   { id: 'pitch', title: 'sounds.rulePitch', body: 'sounds.rulePitchBody', layer: 'temperature' },
   { id: 'volume', title: 'sounds.ruleVolume', body: 'sounds.ruleVolumeBody', layer: 'wildfire' },
@@ -413,12 +400,6 @@ export function DataPage() {
           </ul>
         </section>
       ) : null}
-      <h2>{t('data.steps')}</h2>
-      <ol className="grid list-decimal gap-2 ps-5">
-        {STEPS.map((step) => (
-          <li key={step}>{step}</li>
-        ))}
-      </ol>
       <h2>{t('data.attributionTitle')}</h2>
       <p>{t('data.attributionBody')}</p>
       <p>{t('data.attributionBody2')}</p>
