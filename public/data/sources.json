@@ -8,6 +8,7 @@
       "url": "https://www.spaceappschallenge.org/2026/challenges/the-earth-information-jukebox/",
       "license": "Space Apps terms",
       "usedFor": "Challenge brief",
+      "usedForAr": "ملخص التحدي",
       "key": "none",
       "group": "nasa",
       "check": "TLS incomplete from the build box"
@@ -18,6 +19,7 @@
       "url": "https://svs.gsfc.nasa.gov/gallery/earth-information-center/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Index and links",
+      "usedForAr": "الفهرس والروابط",
       "key": "none",
       "group": "nasa",
       "check": "WebFetch 2026-11-13"
@@ -28,6 +30,7 @@
       "url": "https://svs.gsfc.nasa.gov/13786/",
       "license": "SYSTEM Sounds; NASA/ESA",
       "usedFor": "Sonification reference",
+      "usedForAr": "مثال لتحويل البيانات لصوت",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -38,6 +41,7 @@
       "url": "https://svs.gsfc.nasa.gov/5313/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Night lights change",
+      "usedForAr": "تغيّر أضواء الليل",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -48,6 +52,7 @@
       "url": "https://svs.gsfc.nasa.gov/5475/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Equirect night lights",
+      "usedForAr": "خريطة مسطحة لأضواء الليل",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -58,6 +63,7 @@
       "url": "https://svs.gsfc.nasa.gov/3912/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Ocean currents and SST frames",
+      "usedForAr": "تيارات المحيط وإطارات حرارة السطح",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -68,6 +74,7 @@
       "url": "https://svs.gsfc.nasa.gov/5425/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Ocean visuals",
+      "usedForAr": "مشاهد للمحيط",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -78,6 +85,7 @@
       "url": "https://svs.gsfc.nasa.gov/5669/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Aerosol species",
+      "usedForAr": "أنواع الجسيمات العالقة",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -88,6 +96,7 @@
       "url": "https://svs.gsfc.nasa.gov/5533/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Air quality frames",
+      "usedForAr": "خرائط جودة الهوا",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -98,6 +107,7 @@
       "url": "https://svs.gsfc.nasa.gov/5196/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Optional CO2 visual",
+      "usedForAr": "عرض اختياري لثاني أكسيد الكربون",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -108,6 +118,7 @@
       "url": "https://svs.gsfc.nasa.gov/5011/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Lightning",
+      "usedForAr": "البرق",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -118,6 +129,7 @@
       "url": "https://svs.gsfc.nasa.gov/4960/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Optional intro",
+      "usedForAr": "مقدمة اختيارية",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -128,6 +140,7 @@
       "url": "https://svs.gsfc.nasa.gov/4950/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Forest height, past the cut line",
+      "usedForAr": "ارتفاع الغابات بعد حد القطع",
       "key": "none",
       "group": "nasa",
       "check": "API 2026-11-13"
@@ -138,6 +151,7 @@
       "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
       "license": "GIBS acknowledgement",
       "usedFor": "Textures, colormaps, daily layers",
+      "usedForAr": "صور السطح وتدرجات الألوان والطبقات اليومية",
       "key": "none",
       "group": "nasa",
       "check": "Fetched 2026-11-13"
@@ -148,6 +162,7 @@
       "url": "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Reference",
+      "usedForAr": "مرجع",
       "key": "none",
       "group": "nasa",
       "check": "2026-11-13"
@@ -158,6 +173,7 @@
       "url": "https://firms.modaps.eosdis.nasa.gov/",
       "license": "LANCE FIRMS / ESDIS acknowledgement",
       "usedFor": "Wildfire points",
+      "usedForAr": "نقط الحرائق",
       "key": "FIRMS_MAP_KEY for the area API; none for the 24 h CSV",
       "group": "nasa",
       "check": "24 h CSV header fetched 2026-11-13"
@@ -168,6 +184,7 @@
       "url": "https://data.giss.nasa.gov/gistemp/",
       "license": "Credit the GISTEMP Team",
       "usedFor": "Temperature",
+      "usedForAr": "درجة الحرارة",
       "key": "none",
       "group": "nasa",
       "check": "CSV fetched 2026-11-13"
@@ -178,6 +195,7 @@
       "url": "https://eonet.gsfc.nasa.gov/api/v3/events",
       "license": "Credit NASA EONET",
       "usedFor": "Live events",
+      "usedForAr": "الأحداث المباشرة",
       "key": "none",
       "group": "nasa",
       "check": "Fetched 2026-11-13"
@@ -188,6 +206,7 @@
       "url": "https://power.larc.nasa.gov/",
       "license": "Credit NASA LaRC POWER",
       "usedFor": "Optional Cairo history",
+      "usedForAr": "سجل اختياري للقاهرة",
       "key": "none",
       "group": "nasa",
       "check": "Page checked 2026-11-13"
@@ -198,6 +217,7 @@
       "url": "https://epic.gsfc.nasa.gov/api/natural",
       "license": "Credit the NASA EPIC team",
       "usedFor": "Optional Earth today",
+      "usedForAr": "صورة اختيارية للأرض النهارده",
       "key": "none",
       "group": "nasa",
       "check": "Page checked 2026-11-13"
@@ -208,6 +228,7 @@
       "url": "https://cmr.earthdata.nasa.gov/search/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Pipeline discovery",
+      "usedForAr": "البحث عن بيانات للمعالجة",
       "key": "none",
       "group": "nasa",
       "check": "2026-11-13"
@@ -218,6 +239,7 @@
       "url": "https://worldview.earthdata.nasa.gov/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Layer browsing reference",
+      "usedForAr": "مرجع لتصفّح الطبقات",
       "key": "none",
       "group": "nasa",
       "check": "2026-11-13"
@@ -228,6 +250,7 @@
       "url": "https://earth.gov/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Vital-sign links",
+      "usedForAr": "روابط مؤشرات الأرض",
       "key": "none",
       "group": "nasa",
       "check": "2026-11-13"
@@ -238,6 +261,7 @@
       "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Usage rules",
+      "usedForAr": "قواعد استخدام المواد",
       "key": "none",
       "group": "nasa",
       "check": "2026-11-13"
@@ -248,6 +272,7 @@
       "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
       "license": "US government public domain; cite NOAA NCEI 2022",
       "usedFor": "Height, bathymetry, water mask, normals",
+      "usedForAr": "الارتفاع وتضاريس القاع وقناع الميه واتجاهات السطح",
       "key": "none",
       "group": "other",
       "check": "Grid fetched and averaged 2026-11-13"
@@ -258,6 +283,7 @@
       "url": "https://gml.noaa.gov/aftp/products/trends/co2/co2_mm_mlo.csv",
       "license": "NOAA GML (Lan, Tans, Thoning)",
       "usedFor": "CO2",
+      "usedForAr": "ثاني أكسيد الكربون",
       "key": "none",
       "group": "other",
       "check": "CSV fetched 2026-11-13"
@@ -268,6 +294,7 @@
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_daily_mlo.csv",
       "license": "NOAA GML",
       "usedFor": "CO2 daily",
+      "usedForAr": "ثاني أكسيد الكربون يوم بيوم",
       "key": "none",
       "group": "other",
       "check": "CSV fetched 2026-11-13"
@@ -278,6 +305,7 @@
       "url": "https://nsidc.org/data/g02135/versions/4",
       "license": "Cite Fetterer et al., NSIDC",
       "usedFor": "Sea ice",
+      "usedForAr": "جليد البحر",
       "key": "none",
       "group": "other",
       "check": "September CSV fetched 2026-11-13"
@@ -288,6 +316,7 @@
       "url": "https://api.open-meteo.com/v1/forecast",
       "license": "CC BY 4.0; Weather data by Open-Meteo.com",
       "usedFor": "Cairo weather",
+      "usedForAr": "طقس القاهرة",
       "key": "none",
       "group": "other",
       "check": "Fetched 2026-11-13"
@@ -298,6 +327,7 @@
       "url": "https://air-quality-api.open-meteo.com/v1/air-quality",
       "license": "CC BY 4.0; modified Copernicus Atmosphere Monitoring Service information",
       "usedFor": "Cairo model air quality",
+      "usedForAr": "نموذج جودة الهوا في القاهرة",
       "key": "none",
       "group": "other",
       "check": "Fetched 2026-11-13"
@@ -308,6 +338,7 @@
       "url": "https://open-meteo.com/en/terms",
       "license": "Open-Meteo terms",
       "usedFor": "Rate limits",
+      "usedForAr": "حدود الاستخدام",
       "key": "none",
       "group": "other",
       "check": "2026-11-13"
@@ -318,6 +349,7 @@
       "url": "https://api.openaq.org/v3/",
       "license": "OpenAQ terms; cite each provider",
       "usedFor": "Optional measured air quality",
+      "usedForAr": "قياسات اختيارية لجودة الهوا",
       "key": "OPENAQ_API_KEY",
       "group": "other",
       "check": "401 without a key, 2026-11-13"
@@ -328,6 +360,7 @@
       "url": "https://www.naturalearthdata.com/",
       "license": "Public domain; Made with Natural Earth",
       "usedFor": "Region outlines",
+      "usedForAr": "حدود المناطق",
       "key": "none",
       "group": "other",
       "check": "CDN checked 2026-11-13"
@@ -338,6 +371,7 @@
       "url": "https://www.gebco.net/data-products/gridded-bathymetry-data",
       "license": "GEBCO terms",
       "usedFor": "Optional bathymetry",
+      "usedForAr": "تضاريس اختيارية لقاع البحر",
       "key": "none",
       "group": "other",
       "check": "Not used; ETOPO is the height source"
@@ -348,6 +382,7 @@
       "url": "https://developers.cloudflare.com/r2/",
       "license": "Cloudflare terms",
       "usedFor": "Asset host",
+      "usedForAr": "استضافة ملفات المشروع",
       "key": "R2 credentials",
       "group": "other",
       "check": "Bucket earth-listens-assets"
@@ -358,6 +393,7 @@
       "url": "https://svs.gsfc.nasa.gov/14439/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "GEOS-CF CO context. Producer Katie Jepson; visualizer Joseph V. Ardizzone; technical support Aaron E. Lepsch.",
+      "usedForAr": "خلفية عن أول أكسيد الكربون في GEOS-CF. الإنتاج: Katie Jepson؛ العرض: Joseph V. Ardizzone؛ الدعم الفني: Aaron E. Lepsch.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -368,6 +404,7 @@
       "url": "https://svs.gsfc.nasa.gov/5151/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Near-surface PM2.5 still. NASA GMAO.",
+      "usedForAr": "صورة للجسيمات الدقيقة قرب السطح من NASA GMAO.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -378,6 +415,7 @@
       "url": "https://svs.gsfc.nasa.gov/5152/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Near-surface ozone still. NASA GMAO.",
+      "usedForAr": "صورة للأوزون قرب السطح من NASA GMAO.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -388,6 +426,7 @@
       "url": "https://svs.gsfc.nasa.gov/5153/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Near-surface CO still. NASA GMAO; visualizer Joseph V. Ardizzone.",
+      "usedForAr": "صورة لأول أكسيد الكربون قرب السطح من NASA GMAO. العرض: Joseph V. Ardizzone.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -398,6 +437,7 @@
       "url": "https://svs.gsfc.nasa.gov/5154/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Near-surface NOx still. NASA GMAO.",
+      "usedForAr": "صورة لأكاسيد النيتروجين قرب السطح من NASA GMAO.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -408,6 +448,7 @@
       "url": "https://svs.gsfc.nasa.gov/5518/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Listed for later. Not used as a texture in this build.",
+      "usedForAr": "مرجع للمستقبل. مش مستخدم كصورة سطح في النسخة دي.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -418,6 +459,7 @@
       "url": "https://svs.gsfc.nasa.gov/5552/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Equirect aerosol still. Not bundled in this build.",
+      "usedForAr": "صورة مسطحة للجسيمات العالقة. مش مرفقة بالنسخة دي.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -428,6 +470,7 @@
       "url": "https://svs.gsfc.nasa.gov/5572/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Aerosol species context. DOI 10.5281/zenodo.16782523.",
+      "usedForAr": "مرجع لأنواع الجسيمات العالقة. DOI: 10.5281/zenodo.16782523.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -438,6 +481,7 @@
       "url": "https://svs.gsfc.nasa.gov/5113/",
       "license": "NASA media guidelines; credit required; no implied endorsement",
       "usedFor": "Fire citation already used in ATTRIBUTION. No still is bundled.",
+      "usedForAr": "مرجع الحرائق موجود في ATTRIBUTION. مفيش صورة مرفقة.",
       "key": "none",
       "group": "nasa",
       "check": "Item page not fetched from this environment on 2026-11-13"
@@ -448,6 +492,7 @@
       "url": "https://opendap.nccs.nasa.gov/dods/gmao/geos-cf/assim/",
       "license": "NASA; credit GMAO",
       "usedFor": "Cairo air-quality history, collection aqc_tavg_1hr_g1440x721_v1. No key.",
+      "usedForAr": "سجل جودة الهوا في القاهرة، مجموعة aqc_tavg_1hr_g1440x721_v1. مش محتاج مفتاح.",
       "key": "none",
       "group": "nasa",
       "check": "Cairo pm25_rh35_gcc cell returned 57.632145 on 2026-11-13"
@@ -458,6 +503,7 @@
       "url": "https://gmao.gsfc.nasa.gov/pubs/docs/Knowland1446.pdf",
       "license": "NASA GMAO",
       "usedFor": "GMAO Office Note No. 17 (Version 1.3), 12 December 2022. PM2.5 and gas file spec.",
+      "usedForAr": "مذكرة GMAO رقم 17، إصدار 1.3، 12 ديسمبر 2022. مواصفات ملفات الجسيمات الدقيقة والغازات.",
       "key": "none",
       "group": "nasa",
       "check": "PDF not downloaded on 2026-11-13"
@@ -468,6 +514,7 @@
       "url": "https://gmao.gsfc.nasa.gov/pubs/docs/Lucchesi1203.pdf",
       "license": "NASA GMAO",
       "usedFor": "GMAO Office Note No. 4 (Version 1.2), 11 July 2018.",
+      "usedForAr": "مذكرة GMAO رقم 4، إصدار 1.2، 11 يوليو 2018.",
       "key": "none",
       "group": "nasa",
       "check": "PDF not downloaded on 2026-11-13"
@@ -478,6 +525,7 @@
       "url": "https://gmao.gsfc.nasa.gov/gmao-products/geos-cf/",
       "license": "NASA GMAO",
       "usedFor": "GEOS-CF product citation alongside Knowland.",
+      "usedForAr": "مرجع منتج GEOS-CF بجانب مرجع Knowland.",
       "key": "none",
       "group": "nasa",
       "check": "Page not fetched from this environment on 2026-11-13"
@@ -488,6 +536,7 @@
       "url": "https://docs.github.com/en/repositories/releasing-projects-on-github",
       "license": "GitHub terms",
       "usedFor": "Archive of record for 4K and 8K",
+      "usedForAr": "أرشيف النسخ بدقة 4K و8K",
       "key": "GITHUB_TOKEN",
       "group": "other",
       "check": "Release data-v1 is created by Hassan"
