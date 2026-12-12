@@ -226,7 +226,7 @@ export function Shell({ children, locale }: { children: ReactNode; locale: strin
 
   const onQuiz = pathname.endsWith('/quiz');
   const onEntry = pathname === '/';
-  const showChrome = !onEntry || hub || demo;
+  const showChrome = !onEntry || hub;
   const showFooter = showChrome && pathname !== '/listen';
 
   return (
