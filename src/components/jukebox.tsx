@@ -349,7 +349,7 @@ export function Jukebox({ embedded = false }: { embedded?: boolean }) {
           ) : null}
         </div>
       </div>
-      <p lang="en">{t('banner.nasa')}</p>
+      <p>{t('banner.nasa')}</p>
     </section>
   );
 }
