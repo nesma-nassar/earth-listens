@@ -34,6 +34,7 @@ export const SourceCatalogEntrySchema = z.object({
   url: z.string().url(),
   license: z.string().min(1),
   usedFor: z.string().min(1),
+  usedForAr: z.string().min(1).optional(),
   key: z.string().min(1),
   group: z.enum(['nasa', 'other']),
   check: z.string().min(1),
