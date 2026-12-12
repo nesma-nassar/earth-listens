@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Eye, Globe2, Play, RotateCcw, Search, Volume2, Wrench } from 'lucide-react';
 import { toast } from 'sonner';
 import { LAYER_IDS, type LayerId, type SettingKey, type Settings } from '@/core/actions';
@@ -326,8 +326,17 @@ interface FeedRow {
 
 export function DataPage() {
   const t = useTranslations();
+  const locale = useLocale();
   const [sources, setSources] = useState<
-    { id: string; name: string; url: string; license: string; usedFor: string; key: string }[]
+    {
+      id: string;
+      name: string;
+      url: string;
+      license: string;
+      usedFor: string;
+      usedForAr?: string;
+      key: string;
+    }[]
   >([]);
   const [sourcesStatus, setSourcesStatus] = useState<'loading' | 'ready' | 'error'>('loading');
   const [feeds, setFeeds] = useState<FeedRow[]>([]);
@@ -380,8 +389,8 @@ export function DataPage() {
         ? t('data.feedCached')
         : t('data.feedFailed');
   return (
-    <article className="mx-auto grid max-w-3xl gap-4 px-4 pb-24">
-      <h1 className="display text-5xl">{t('data.title')}</h1>
+    <article className="mx-auto grid w-full max-w-3xl min-w-0 grid-cols-[minmax(0,1fr)] gap-4 px-4 pb-24">
+      <h1 className="display text-4xl break-words sm:text-5xl">{t('data.title')}</h1>
       <p>{t('data.lead')}</p>
       <p>{t('banner.sample')}</p>
       {feeds.length > 0 ? (
@@ -393,7 +402,9 @@ export function DataPage() {
                 key={feed.id}
                 className="flex items-center justify-between gap-3 rounded-lg border border-white/15 px-3 py-2"
               >
-                <code className="font-mono text-sm">{feed.id}</code>
+                <code dir="ltr" className="min-w-0 font-mono text-sm [overflow-wrap:anywhere]">
+                  {feed.id}
+                </code>
                 <span data-status={feed.status}>{feedLabel(feed.status)}</span>
               </li>
             ))}
@@ -404,7 +415,10 @@ export function DataPage() {
       <p>{t('data.attributionBody')}</p>
       <p>{t('data.attributionBody2')}</p>
       <h2>{t('data.sourcesTitle')}</h2>
-      <table className="w-full text-sm" aria-busy={sourcesStatus === 'loading'}>
+      <table
+        className="w-full table-fixed text-sm [overflow-wrap:anywhere]"
+        aria-busy={sourcesStatus === 'loading'}
+      >
         <caption>{t('data.sourcesCaption')}</caption>
         <thead>
           <tr>
@@ -441,13 +455,17 @@ export function DataPage() {
                 <a href={source.url}>{source.name}</a>
                 <span className="block text-xs">{source.license}</span>
               </td>
-              <td>{source.usedFor}</td>
-              <td>{source.key}</td>
+              <td lang={locale === 'ar' && source.usedForAr ? 'ar' : 'en'} dir="auto">
+                {locale === 'ar' ? (source.usedForAr ?? source.usedFor) : source.usedFor}
+              </td>
+              <td>
+                {source.key === 'none' ? t('data.keyNone') : <bdi lang="en">{source.key}</bdi>}
+              </td>
             </tr>
           ))}
         </tbody>
       </table>
-      <p lang="en">{t('banner.nasa')}</p>
+      <p>{t('banner.nasa')}</p>
       <p>{t('data.validation')}</p>
       <p>
         <a href="https://github.com/HassenTMLCSSJS/earth-listens/actions">CI</a>
@@ -760,4 +778,4 @@ export function SettingsPage() {
       </div>
     </div>
   );
-}
+    }
