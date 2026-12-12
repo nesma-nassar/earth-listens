@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import * as Slider from '@radix-ui/react-slider';
 import * as ToggleGroup from '@radix-ui/react-toggle-group';
 import {
@@ -19,7 +19,8 @@ import { getPlayer, unlockAudio } from '@/modules/sonification';
 import { GlobeStage } from '@/components/globe-stage';
 
 function FreshnessChip({ demo }: { demo: boolean }) {
-  const lang = useAppStore((state) => state.lang);
+  const locale = useLocale();
+  const lang = locale === 'ar' ? 'ar' : 'en';
   const layerId = useAppStore((state) => state.layers[0] ?? 'temperature');
   const envelope = useAppStore((state) => state.catalog[layerId]?.feed);
   const [fallback, setFallback] = useState('');
@@ -149,15 +150,26 @@ export function Jukebox({ embedded = false }: { embedded?: boolean }) {
                 else dispatch({ type: 'combine_layers', ids }, 'pointer');
               }}
             >
-              {LAYER_IDS.map((id) => (
-                <ToggleGroup.Item
-                  key={id}
-                  value={id}
-                  className="data-[state=on]:bg-data data-[state=on]:text-space-950 min-h-11 rounded-full border border-white/20 px-4"
-                >
-                  {t(`layers.${id}`)}
-                </ToggleGroup.Item>
-              ))}
+              {LAYER_IDS.map((id) => {
+                const isSample = catalog[id]?.isSample === true;
+                return (
+                  <ToggleGroup.Item
+                    key={id}
+                    value={id}
+                    aria-label={
+                      isSample ? `${t(`layers.${id}`)} (${t('listen.sampleTag')})` : undefined
+                    }
+                    className="data-[state=on]:bg-data data-[state=on]:text-space-950 min-h-11 rounded-full border border-white/20 px-4"
+                  >
+                    {t(`layers.${id}`)}
+                    {isSample ? (
+                      <span className="text-ink-muted ms-1.5 text-[0.7em] tracking-wide uppercase">
+                        {t('listen.sampleTag')}
+                      </span>
+                    ) : null}
+                  </ToggleGroup.Item>
+                );
+              })}
             </ToggleGroup.Root>
           </fieldset>
           {layers[0] === 'night_lights' ? (
